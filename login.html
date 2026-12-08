@@ -1,3 +1,0 @@
-{% extends "base.html" %}{% block title %}Masuk{% endblock %}{% block auth %}
-<div class="auth-card"><span class="eyebrow">SELAMAT DATANG KEMBALI</span><h2>Masuk ke akunmu</h2><p class="muted">Lanjutkan pencatatan usaha tani dengan TaniRasio.</p>
-<form method="post" class="form-stack"><label>Email atau nomor HP<input name="kontak" required placeholder="Masukkan email / nomor HP" autocomplete="username"></label><label>Password<input type="password" name="password" required placeholder="Masukkan password" autocomplete="current-password"></label><button class="btn primary full">Masuk ke Dashboard <span>→</span></button></form><p class="auth-switch">Belum punya akun? <a href="{{ url_for('register') }}">Daftar sekarang</a></p></div>{% endblock %}
